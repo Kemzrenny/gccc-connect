@@ -2,7 +2,7 @@
 
 One-page link hub for **Glory Centre Community Church, Ojodu**: the page behind the QR codes on chair stickers and first-timer cards.
 
-Sections: welcome hero with a gathering badge that alternates every 5 seconds between today's gatherings and the next one (Lagos time), the next-step cards, grouped as Give, Grow, Watch & listen, Special Programmes and Explore GRM, weekly meetings, PZak's welcome and first-timer playlists, and social links.
+Copy is kept short on purpose (cards have a heading and button, few descriptions). Sections: welcome hero with a gathering badge that alternates every 5 seconds between today's gatherings and the next one (Lagos time), the next-step cards, grouped as Give, Grow, Watch & listen, Special Programmes and Explore GRM, weekly meetings, PZak's welcome and first-timer playlists, and social links.
 
 ## Editing links
 

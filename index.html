@@ -77,7 +77,7 @@ p{margin:0}
 .hero h1 .nw{white-space:nowrap}
 .hero-copy{display:grid;gap:14px;max-width:34rem;align-content:end}
 .hero-copy p{color:#d9dae0;font-size:1.04rem}
-.hero-copy p strong{color:var(--white);font-weight:700}
+.hero-copy .lede{color:var(--white);font-weight:600;font-size:1.15rem}
 .paths{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
 .paths .btn{justify-content:center;padding:14px 10px;font-size:.9rem}
 @media (min-width:820px){.paths{display:flex;flex-wrap:wrap}.paths .btn{padding:14px 18px;font-size:.95rem}}
@@ -110,11 +110,11 @@ p{margin:0}
 .grp-head::after{content:"";flex:1;height:1px;background:var(--line-on-ink)}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .full{grid-column:1 / -1}
-@media (max-width:819px){.m-full{grid-column:1 / -1;min-height:0}}
-.tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:180px;padding:18px;text-decoration:none;border-radius:6px;overflow:hidden;transition:transform .18s ease}
+@media (max-width:819px){.m-full{grid-column:1 / -1;min-height:0}.cards .full{min-height:0}}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:20px;min-height:150px;padding:18px;text-decoration:none;border-radius:6px;overflow:hidden;transition:transform .18s ease}
 .tile:hover{transform:translateY(-3px)}
 .tile .k{display:block;line-height:1.35;font-family:var(--mono);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
-.tile h3{font-family:var(--display);font-weight:600;font-size:1.3rem;line-height:1.08;word-spacing:.05em;margin-top:6px}
+.tile h3{font-family:var(--display);font-weight:600;font-size:1.3rem;line-height:1.08;word-spacing:.05em;margin-top:0}
 .tile p{font-size:.9rem;line-height:1.45;margin-top:6px;opacity:.92;max-width:34ch}
 .tile .ico{width:30px;height:30px;display:block;margin-bottom:4px}
 .tile .go{display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;font-size:.86rem;padding-top:10px;border-top:1px solid color-mix(in srgb,currentColor 22%,transparent)}
@@ -134,7 +134,7 @@ p{margin:0}
 .t-give{min-height:0;padding:20px 16px;gap:16px}
 .tile.t-give h3{font-size:clamp(1.55rem,6.6vw,2.6rem);line-height:1.04}
 .t-give .wave-deco{position:absolute;right:-8px;top:10px;width:84px;height:auto;opacity:.16;pointer-events:none}
-.t-fol{min-height:250px;background:var(--yellow);color:var(--ink)}
+.t-fol{min-height:200px;background:var(--yellow);color:var(--ink)}
 .tile.t-fol h3{font-size:clamp(1.6rem,7.2vw,3.4rem);line-height:.98}
 .t-fol .grace{font-family:var(--hand);font-size:clamp(1.45rem,6.2vw,2.1rem);line-height:1;color:var(--red);margin-top:4px}
 .t-aaac{background:var(--ink-2);color:var(--white);border:1px solid var(--line-on-ink)}
@@ -264,7 +264,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 
 /* ---------- Small phones ---------- */
 @media (max-width:419px){
-  .tile{padding:16px 14px;min-height:160px;gap:16px}
+  .tile{padding:16px 14px;min-height:132px;gap:16px}
   .tile h3{font-size:1.16rem}
   .tile .go{font-size:.82rem}
   .t-give{min-height:0}
@@ -317,7 +317,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
           <h1><span class="nw">Welcome to</span> <span class="y">Church!</span></h1>
         </div>
         <div class="hero-copy">
-          <p><strong>Your experience with God doesn’t end here.</strong> There’s so much more to explore, experience and be a part of.</p>
+          <p class="lede">Your experience with God doesn’t end here.</p>
           <div class="paths">
             <a class="btn btn-blue" href="#new">First time here? <svg><use href="#arrow"/></svg></a>
             <a class="btn btn-ghost" href="#steps">See what’s next</a>
@@ -332,7 +332,6 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
   <section class="sec" id="steps" style="padding-top:20px">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow" style="color:var(--yellow)">The service ends, the experience continues</span>
         <h2>Take the next step</h2>
       </div>
 
@@ -340,7 +339,6 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
         <a class="tile t-red t-give" data-link="give" href="#" id="give">
           <img class="wave-deco" src="img/gccc-mark.png" alt="" aria-hidden="true">
           <div>
-            <span class="k">Give with purpose</span>
             <h3>Be part of what God is building</h3>
           </div>
           <span class="go">Give an offering <svg><use href="#arrow"/></svg></span>
@@ -352,35 +350,28 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
             <div class="cards">
               <a class="tile t-ink" data-link="believers" href="#">
                 <div>
-                  <span class="k">Foundations</span>
                   <h3>Believers’ Class</h3>
-                  <p>Build your faith foundation.</p>
                 </div>
                 <span class="go">Join the class <svg><use href="#arrow"/></svg></span>
               </a>
               <a class="tile t-paper" data-link="gloryHomes" href="#">
                 <div>
-                  <span class="k">Community</span>
                   <h3>Glory Homes</h3>
-                  <p>Near you, Saturdays at 5:00pm.</p>
+                  <p>Saturdays, 5:00pm</p>
                 </div>
                 <span class="go">Find a home <svg><use href="#arrow"/></svg></span>
               </a>
-              <a class="tile t-blue m-full" data-link="teens" href="#">
+              <a class="tile t-blue" data-link="teens" href="#">
                 <div>
-                  <span class="k">Teens ministry</span>
                   <h3>Glory Realms Teens Church</h3>
-                  <p>A place for young people to grow into all God has called them to be.</p>
                 </div>
-                <span class="go">Explore Teens Church <svg><use href="#arrow"/></svg></span>
+                <span class="go">Explore <svg><use href="#arrow"/></svg></span>
               </a>
-              <a class="tile t-ink m-full" data-link="children" href="#">
+              <a class="tile t-ink" data-link="children" href="#">
                 <div>
-                  <span class="k">Children’s ministry</span>
                   <h3>GCCC Children’s Ministry</h3>
-                  <p>A place for children to know God and build their faith.</p>
                 </div>
-                <span class="go">Explore Children’s Church <svg><use href="#arrow"/></svg></span>
+                <span class="go">Explore <svg><use href="#arrow"/></svg></span>
               </a>
             </div>
           </section>
@@ -404,9 +395,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
               </a>
               <a class="tile t-yellow full" href="#follow">
                 <div>
-                  <span class="k">Social</span>
                   <h3>Follow us online</h3>
-                  <p>YouTube, Instagram, Facebook, Mixlr and Spotify.</p>
                 </div>
                 <span class="go">See all platforms <svg><use href="#arrow"/></svg></span>
               </a>
@@ -419,18 +408,15 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
           <div class="cards cards-3">
             <a class="tile t-fol" data-link="fol" href="#">
               <div>
-                <span class="k">Festival</span>
                 <h3>Festival of Life</h3>
                 <div class="grace">Extravagant Grace</div>
-                <p>Get ready to experience Extravagant Grace.</p>
               </div>
               <span class="go">Learn more <svg><use href="#arrow"/></svg></span>
             </a>
             <a class="tile t-aaac" data-link="aaac" href="#">
               <div>
-                <span class="k">Congress</span>
                 <h3>AAAC</h3>
-                <p>All African Apostolic Congress. Something worth looking forward to.</p>
+                <p>All African Apostolic Congress</p>
               </div>
               <span class="go">Learn more <svg><use href="#arrow"/></svg></span>
             </a>
@@ -439,9 +425,8 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 
         <a class="tile t-grm" data-link="grm" href="#">
           <div>
-            <span class="k">Our parent ministry</span>
             <h3>Glory Realms Ministries</h3>
-            <p>GCCC is part of the Glory Realms Ministries family. Discover the wider ministry we belong to.</p>
+            <p>Our parent ministry</p>
           </div>
           <span class="go">Visit the GRM website <svg><use href="#arrow"/></svg></span>
         </a>
@@ -453,9 +438,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
   <section class="sec week-band" id="week">
     <div class="wrap week-layout">
       <div class="sec-head">
-        <span class="eyebrow">Every week at GCCC Ojodu</span>
         <h2>There’s a place for you all week</h2>
-        <p>Same times, every week. Come for one, stay for all.</p>
       </div>
       <div>
         <div class="week" id="week-list"></div>
@@ -467,9 +450,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
   <section class="sec new-band" id="new">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">First time with us</span>
         <h2>This is home. Welcome!</h2>
-        <p>We are certain luck didn’t just bring you here today. Our family just got bigger, and we are so excited to have you as part of it.</p>
       </div>
 
       <div class="new-grid">
@@ -487,12 +468,9 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
         </article>
 
         <aside class="home-card">
-          <span class="eyebrow" style="color:var(--yellow)">From the handshake to the family</span>
           <h3>Let’s put a little more details <span>to the face</span></h3>
-          <p>We hope you enjoyed meeting your new brothers and sisters. From the applause to the warm handshakes, we hope you could feel just how much we want you here.</p>
-          <p>Help your new family know you better. It takes about two minutes.</p>
+          <p>Help your new family know you better.</p>
           <a class="btn btn-blue" data-link="welcomeForm" href="#">Fill the welcome card <svg><use href="#arrow"/></svg></a>
-          <span class="fine">Prefer paper? Hand your card to the follow-up team.</span>
         </aside>
       </div>
 
@@ -502,12 +480,12 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
       <div class="plays">
         <a class="play p-msg" data-link="messages" href="#">
           <span class="disc"><svg><use href="#playi"/></svg></span>
-          <span><small>Shhhhh. There’s something good in here</small><strong>Messages</strong><span class="l">This is what builds us. Press play.</span></span>
+          <span><strong>Messages</strong><span class="l">Shhhhh. There’s something good in here.</span></span>
           <svg class="arr"><use href="#arrow"/></svg>
         </a>
         <a class="play p-wor" data-link="worship" href="#">
           <span class="disc"><svg><use href="#playi"/></svg></span>
-          <span><small>Songs we sing together</small><strong>Worship</strong><span class="l">Take the sound of Sunday home with you.</span></span>
+          <span><strong>Worship</strong><span class="l">Songs we sing together.</span></span>
           <svg class="arr"><use href="#arrow"/></svg>
         </a>
       </div>
@@ -519,9 +497,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
     <div class="wrap conn-grid">
       <div>
         <div class="sec-head" style="margin-bottom:18px">
-          <span class="eyebrow" style="color:var(--yellow)">Stay in the loop</span>
           <h2>Find us online</h2>
-          <p>Glory Centre Community Church on every platform. Stream services live and catch up any time.</p>
         </div>
         <div class="socials">
           <a class="soc" data-link="youtube" href="#"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="7.5" width="9" height="9" fill="#fff"/><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</a>
@@ -535,7 +511,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
         <span class="q" aria-hidden="true">?</span>
         <div>
           <strong>Need help?</strong>
-          <p>Speak to an usher for any assistance. They’re in every aisle and happy to help.</p>
+          <p>Speak to any usher.</p>
         </div>
       </div>
     </div>
