@@ -2,7 +2,9 @@
 
 One-page link hub for **Glory Centre Community Church, Ojodu**: the page behind the QR codes on chair stickers and first-timer cards.
 
-Copy is kept short on purpose (cards have a heading and button, few descriptions). Sections: welcome hero with a gathering badge that alternates every 5 seconds between today's gatherings and the next one (Lagos time), the next-step cards, grouped as Give, Grow, Watch & listen, Special Programmes and Explore GRM, weekly meetings, PZak's welcome and first-timer playlists, and social links.
+Copy is kept short on purpose (cards have a heading and button, few descriptions).
+
+Page order, one scroll: hero (photo grid, two buttons) → a word from our pastor → first time here (welcome card, playlists) → Stay connected: Give, Grow, Watch & listen, Special Programmes, weekly schedule, Find us online.
 
 ## Editing links
 
@@ -32,8 +34,9 @@ Edit the `SCHEDULE` array in `index.html`. `mins` sets how long the "Happening n
 
 - Chair sticker "Scan to see what's next": the page URL
 - First-timers card: the page URL + `#new`
+- "Stay connected" part of the page: the page URL + `#stay`
 - "Scan to GIVE": the giving link directly
 
 ## Fonts
 
-Clash Display 600 is embedded as a base64 `@font-face` at the top of the stylesheet. When this page moves onto gloryrealmsministries.org, remove that block and use the site's own Clash Display. Body text uses Poppins from Google Fonts.
+Clash Display 600 is embedded as a base64 `@font-face` at the top of the stylesheet. When this page moves onto gloryrealmsministries.org, remove that block and use the site's own Clash Display. Body text uses Poppins from Google Fonts. These are the only two typefaces on the page.
